@@ -1,7 +1,9 @@
-WebHistory 1.0.6, the first release on TorusApps.com.
+WebHistory 1.0.7
 
-- Check for updates now checks TorusApps.com's signed app list and tells you when a new version is ready.
-- About now has Website, Privacy policy and Email, alongside More apps and Check for updates.
-- A smoother start on Android 12 and later, with no blank flash.
+- Tap a date on the calendar to open that day's page straight away.
+- Days with saved pages now show in bold, filled in automatically for each month.
+- Tapping a day with nothing saved opens the nearest saved page and tells you how far away it is.
+- Fixed historical pages opening blank.
+- If a saved page still comes back empty, you can reload it or try another time.
 
 Details and downloads: https://torusapps.com/webhistory/

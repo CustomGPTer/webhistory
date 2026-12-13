@@ -12,6 +12,18 @@
 
 WebHistory lets you explore old versions of websites from the public web archive: search captures by date, compare a page then and now, keep bookmarks, collections and an offline library, and send pages to be archived. No account.
 
+### Exploring
+
+- **Capture calendars:** See every capture of a page by date.
+- **Compare:** Then and now, side by side.
+- **Directory:** 335 public websites to rediscover.
+
+### Keeping
+
+- **Offline library:** Screenshots, PDFs and saved pages.
+- **Collections:** Organise pages your way.
+- **Save Page Now:** Queue pages for the archive to capture.
+
 ## Download the WebHistory APK
 
 - **Official download:** [torusapps.com/webhistory](https://torusapps.com/webhistory/), with the app's screens, release notes and privacy X-ray.
